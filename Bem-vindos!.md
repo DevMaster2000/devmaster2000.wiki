@@ -1,1 +1,1 @@
-Vamos iniciar no projeto pessoal!
+Vamos iniciar o projeto pessoal!
